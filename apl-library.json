@@ -1,18 +1,19 @@
 {
-  "name": "botorch",
-  "version": "1.0.0",
-  "title": "مكتبة botorch للغة APL",
-  "description": "التحسين البايزي على PyTorch. كلمات عربية للغة APL تلف حزمة botorch.",
-  "entry": "botorch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "botorch"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "botorch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-botorch"
+ "name": "botorch",
+ "version": "1.0.0",
+ "title": "مكتبة botorch للغة APL",
+ "description": "التحسين البايزي على PyTorch. كلمات عربية للغة APL تلف حزمة botorch.",
+ "entry": "botorch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "botorch"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "botorch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-botorch",
+ "package": "botorch"
 }
